@@ -1,4 +1,5 @@
 - [首页](Home)
+- [版本更新与升级影响](Changelog)
 - 开始使用
   - [安装、升级与卸载](SandWorkflow-Installation)
   - [完成一条最小流程](SandWorkflow-First-Workflow)
