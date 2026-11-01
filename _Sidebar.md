@@ -1,5 +1,5 @@
 - [首页](Home)
-- [版本更新与升级影响](Changelog)
+- [版本更新](Changelog)
 - 开始使用
   - [安装、升级与卸载](SandWorkflow-Installation)
   - [完成一条最小流程](SandWorkflow-First-Workflow)
@@ -9,5 +9,5 @@
   - [角色与权限](SandWorkflow-Permissions)
   - [故障排查](SandWorkflow-Troubleshooting)
 - 维护
-  - [开发与打包](SandWorkflow-Development)
+  - [开发与发布包](SandWorkflow-Development)
   - [版本与验收范围](SandWorkflow-Versions)

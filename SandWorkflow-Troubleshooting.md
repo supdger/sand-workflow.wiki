@@ -18,7 +18,7 @@
 
 ## 维护者的只读载荷核对
 
-macOS/Linux 的 Bash，默认在权威源码的 `sandworkflow/` 目录执行：
+下列脚本随维护者源码树的 `tools/` 目录提供，不包含在发行 ZIP 中。macOS/Linux 的 Bash，在源码树根目录执行：
 
 ```bash
 bash tools/check-package-integrity.sh
@@ -32,6 +32,4 @@ bash tools/check-package-integrity.sh
 bash tools/check-sandadmin-host.sh
 ```
 
-默认比较 `/Users/code/project/sand_demo`；检查菜单组件、完整包、后端和前端是否一致，不会安装、修复或启动服务。显式隔离宿主可设置 `SANDADMIN_ROOT`；权威源码路径可设置 `SAND_WORKFLOW_SOURCE`。发现差异先查明哪一侧是权威版本，不从宿主反向覆盖源码。
-
-本轮只运行包完整性检查；未运行宿主比对、SQL 或真实页面恢复。
+它比较宿主与源码的菜单组件、完整包、后端和前端是否一致，不会安装、修复或启动服务。宿主根目录用 `SANDADMIN_ROOT` 指定，源码树根目录用 `SAND_WORKFLOW_SOURCE` 指定；两者都有内置默认值，脚本只在维护者指定的隔离演示宿主上使用。发现差异先查明哪一侧是权威版本，不从宿主反向覆盖源码。
