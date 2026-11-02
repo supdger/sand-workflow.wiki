@@ -21,12 +21,12 @@
 
 ## 维护者脚本
 
-下列脚本随维护者源码树的 `tools/` 目录提供，不包含在发行 ZIP 中。命令在源码树根目录执行。
+下列脚本随维护者源码树的 `release/tools/` 目录提供，不包含在发行 ZIP 中。命令在源码树根目录执行。
 
 更新上游安装结构时，转换工具的参考调用为：
 
 ```bash
-php tools/convert-install-sql.php /path/to/upstream/install.sql
+php release/tools/convert-install-sql.php /path/to/upstream/install.sql
 ```
 
 输入必须来自已核对版本的上游 SQL；命令会重新生成插件安装 SQL，属于源码写入。该工具不是当前 NanoID 运行结构的完整重建入口，生成结果必须与当前模型、运行标识和菜单逐项审阅，不能直接当作 1.0.7 安装基线。生成后还须保持两份生命周期文件一致。它不执行数据库迁移。
@@ -34,7 +34,7 @@ php tools/convert-install-sql.php /path/to/upstream/install.sql
 包完整性检查：
 
 ```bash
-bash tools/check-package-integrity.sh
+bash release/tools/check-package-integrity.sh
 ```
 
 它核对包根和后端的版本、三份 SQL、运行版本、许可证及 NOTICE，不证明构建、安装或业务验收通过。

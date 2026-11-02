@@ -18,10 +18,10 @@
 
 ## 维护者的只读载荷核对
 
-下列脚本随维护者源码树的 `tools/` 目录提供，不包含在发行 ZIP 中。macOS/Linux 的 Bash，在源码树根目录执行：
+下列脚本随维护者源码树的 `release/tools/` 目录提供，不包含在发行 ZIP 中。macOS/Linux 的 Bash，在源码树根目录执行：
 
 ```bash
-bash tools/check-package-integrity.sh
+bash release/tools/check-package-integrity.sh
 ```
 
 通过时输出包版本和宿主最低声明。这只检查元数据、SQL 副本和许可证等一致性。
